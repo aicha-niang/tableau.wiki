@@ -1,1 +1,1 @@
-![](![alt tag](https://user-images.githubusercontent.com/45371078/52307599-63a5f100-299b-11e9-96b8-2c702eff7c95.jpeg))
+![alt tag](https://user-images.githubusercontent.com/45371078/52307599-63a5f100-299b-11e9-96b8-2c702eff7c95.jpeg)
